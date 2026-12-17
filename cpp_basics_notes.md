@@ -97,3 +97,13 @@ A concise summary of fundamental C++ concepts and syntax. For runnable, commente
 - **`std::map<K, V>`**: Ordered associative container mapping unique keys to values.
 - **`std::sort(begin, end)`**: Sorts a range in $O(n \log n)$ time.
 - **Exceptions (`try` / `catch` / `throw`)**: Throw standard exceptions like `std::runtime_error` on invalid states and catch by `const` reference.
+
+---
+
+## 11. Common Pitfalls to Avoid
+
+- **Uninitialized variables**: Always initialize local primitives (`int x = 0;`) before reading them.
+- **Integer division**: `5 / 2` evaluates to `2`; cast at least one operand (`5.0 / 2`) for decimal division.
+- **`=` vs `==`**: `=` assigns a value while `==` compares values.
+- **Out-of-bounds indexing**: `v[i]` does not bounds-check; use `v.at(i)` when bounds safety matters.
+- **`'\n'` vs `std::endl`**: Prefer `'\n'` in loops because `std::endl` flushes the output buffer every time.
