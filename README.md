@@ -1,31 +1,39 @@
-# Data Structures in C++
+# C++ Basics
 
-Clean, self-contained C++ implementations of fundamental data structures with built-in test assertions and usage examples.
+Clean, self-contained C++ basics reference with both a runnable commented program and a quick-reference notes sheet.
 
-## Structure
+## Files
 
-| Topic | Implementation | Key Operations |
-| --- | --- | --- |
-| Arrays | [`01_arrays/dynamic_array.cpp`](01_arrays/dynamic_array.cpp) | `pushBack`, `popBack`, `insertAt`, `removeAt`, `get`, `set` |
-| Linked List | [`02_linked_list/singly_linked_list.cpp`](02_linked_list/singly_linked_list.cpp) | `pushFront`, `pushBack`, `removeValue`, `search`, `reverse` |
-| Stack | [`03_stack/stack.cpp`](03_stack/stack.cpp) | `push`, `pop`, `peek`, `isEmpty`, balanced parentheses check |
-| Queue | [`04_queue/circular_queue.cpp`](04_queue/circular_queue.cpp) | `enqueue`, `dequeue`, `front`, `isFull`, `isEmpty` |
-| Trees | [`05_trees/binary_search_tree.cpp`](05_trees/binary_search_tree.cpp) | `insert`, `search`, `inorder`, `preorder`, `postorder`, `height` |
-| Hashing | [`06_hashing/hash_table.cpp`](06_hashing/hash_table.cpp) | `insert`, `find`, `remove`, separate chaining |
-| Graphs | [`07_graphs/graph_bfs_dfs.cpp`](07_graphs/graph_bfs_dfs.cpp) | `addEdge`, `bfs`, `dfs` (adjacency list) |
+| File | Description |
+| --- | --- |
+| [`cpp_basics.cpp`](cpp_basics.cpp) | Single runnable C++14 file covering all C++ basics with code, comments, and built-in `assert` checks |
+| [`cpp_basics_notes.md`](cpp_basics_notes.md) | Concise basics-only notes and syntax summary |
+
+## Topics Covered
+
+1. Program structure & headers
+2. Variables, fundamental data types, `const`, `auto`, and `static_cast`
+3. Operators (arithmetic, relational, logical, ternary)
+4. Control flow (`if`/`else`, `switch`)
+5. Loops (`for`, range-based `for`, `while`, `do-while`, `break`, `continue`)
+6. Functions (value vs reference, `const&`, overloading, default arguments)
+7. Arrays, `std::string`, and `std::vector`
+8. Pointers (`nullptr`) & references
+9. `struct` & `class` basics (constructors, access specifiers, `const` methods)
+10. Basic STL (`std::pair`, `std::map`, `std::sort`) & exception handling (`try`/`catch`)
 
 ## Compile & Run
 
-Compile any file using `g++` (C++14 or newer):
+Using `g++` (C++14 or newer):
 
 ```bash
-g++ -std=c++14 -Wall -Wextra 01_arrays/dynamic_array.cpp -o dynamic_array
-./dynamic_array
+g++ -std=c++14 -Wall -Wextra cpp_basics.cpp -o cpp_basics
+./cpp_basics
 ```
 
 On Windows (MinGW):
 
 ```powershell
-g++ -std=c++14 -Wall -Wextra 01_arrays/dynamic_array.cpp -o dynamic_array.exe
-.\dynamic_array.exe
+g++ -std=c++14 -Wall -Wextra cpp_basics.cpp -o cpp_basics.exe
+.\cpp_basics.exe
 ```
