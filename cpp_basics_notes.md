@@ -107,3 +107,12 @@ A concise summary of fundamental C++ concepts and syntax. For runnable, commente
 - **`=` vs `==`**: `=` assigns a value while `==` compares values.
 - **Out-of-bounds indexing**: `v[i]` does not bounds-check; use `v.at(i)` when bounds safety matters.
 - **`'\n'` vs `std::endl`**: Prefer `'\n'` in loops because `std::endl` flushes the output buffer every time.
+
+---
+
+## 12. Useful `g++` Compiler Flags
+
+- `-std=c++14` (or `-std=c++17`): Selects the C++ language standard.
+- `-Wall -Wextra`: Enables common compiler warnings to catch bugs early.
+- `-O2`: Turns on standard optimizations for faster execution.
+- `-o output_name`: Names the compiled executable file.
